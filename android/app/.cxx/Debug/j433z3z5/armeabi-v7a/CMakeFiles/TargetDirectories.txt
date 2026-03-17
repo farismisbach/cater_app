@@ -1,0 +1,2 @@
+C:/FlutterProject/cater_app/android/app/.cxx/Debug/j433z3z5/armeabi-v7a/CMakeFiles/edit_cache.dir
+C:/FlutterProject/cater_app/android/app/.cxx/Debug/j433z3z5/armeabi-v7a/CMakeFiles/rebuild_cache.dir
